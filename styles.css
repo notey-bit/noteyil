@@ -1,6 +1,6 @@
-@font-face{font-family:"Rubik Black";src:url(fonts/Rubik-Black.woff2) format("woff2");font-weight:900;font-display:swap}
-@font-face{font-family:"Matti Weiss";src:url(fonts/OHMattyWeiss-Regular.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Noa Price";src:url(fonts/OHNoaPrice-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Rubik Black";src:url(Rubik-Black.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Matti Weiss";src:url(OHMattyWeiss-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Noa Price";src:url(OHNoaPrice-Regular.woff2) format("woff2");font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fffaf0,#1d1a14);--paper:light-dark(#ffffff,#26221a);--ink:light-dark(#171717,#f6f1e4);--soft:light-dark(#5a554b,#c9c1ae);--yellow:#ffd23f;--hl:light-dark(#ffe58a,#8a6d00);--blue:light-dark(#cfe6f7,#24384a);--pink:light-dark(#fadbe4,#4a2a35);--line:light-dark(#ece3cf,#3a342a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
